@@ -13,7 +13,7 @@ Laravel 深入浅出指南
 > 初步规划是从 HTTP 服务入口入手，开始 bootstrap 到注册启动服务提供者，到管道，到中间件，到路由分发为主干；然后后面在讲解容器的特性、实现及方法，和几个重要的服务提供者的代码分析，以及 Laravel 比较重要的设计的分析（如 Facade 类和 Macroable 实现等）。预计看完能帮助 Laravel 新用户能从会用到会独立排错，甚至能独立开发包含服务提供者扩展的能力提升。
 
 
-## [目录](目录)
+## 目录
 * [HTTP入口解析](https://github.com/xiaohuilam/laravel/issues/1)
 * [HTTP Kernel Handle解析](https://github.com/xiaohuilam/laravel/issues/2)
 * [ServiceProvider Register](https://github.com/xiaohuilam/laravel/issues/3)
