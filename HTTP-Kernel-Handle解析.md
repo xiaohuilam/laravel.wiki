@@ -83,8 +83,8 @@
     ];
 ```
 
-在 `Illuminate\Foundation\Http\Kernel` 的 96-98行，调用 `Illuminate\Routing\Router` 的 middlewareGroup 方法，存到 $router 的 [`$middlewareGroup`](https://github.com/xiaohuilam/laravel/blob/d081c918b7e582ec5b3f94316f44834466cec37d/vendor/laravel/framework/src/Illuminate/Routing/Router.php#L854-L866
-) 中
+在 `Illuminate\Foundation\Http\Kernel` 的 96-98行，调用 `Illuminate\Routing\Router` 的 [`middlewareGroup`](https://github.com/xiaohuilam/laravel/blob/d081c918b7e582ec5b3f94316f44834466cec37d/vendor/laravel/framework/src/Illuminate/Routing/Router.php#L854-L866
+) 方法，存到 $router 的 `$middlewareGroup` 中
 ```php
     /**
      * Register a group of middleware.
