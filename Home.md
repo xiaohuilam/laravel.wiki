@@ -22,6 +22,7 @@ Laravel 深入浅出指南
 * RouteServiceProvider 路由服务提供者
 * AuthServiceProvider 认证服务提供者
 * SessionServiceProvider 会话服务提供者
-* 容器 make
-* 容器 singleton
+* Container 的 make、singleton和bind
+* Container 依赖注入
 * Macroable 解析
+* Facade 机制
