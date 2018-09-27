@@ -26,5 +26,6 @@ Laravel 深入浅出指南
 * Container
   * make、singleton和bind
   * 依赖注入
+* 事件机制
 * Macroable 解析
 * Facade 机制
