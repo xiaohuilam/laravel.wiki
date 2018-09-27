@@ -23,7 +23,7 @@ Laravel 深入浅出指南
 * [ServiceProvider Boot](https://github.com/xiaohuilam/laravel/issues/4)
 * [Pipeline 管道](https://github.com/xiaohuilam/laravel/issues/5)
 * 服务提供者详解
-  * RouteServiceProvider
+  * [RouteServiceProvider](https://github.com/xiaohuilam/laravel/issues/6)
   * AuthServiceProvider
   * SessionServiceProvider
 * Container
