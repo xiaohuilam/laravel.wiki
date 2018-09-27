@@ -9,7 +9,7 @@
   * AuthServiceProvider
   * SessionServiceProvider
 * Container
-  * 依赖注入
+  * [依赖注入](https://github.com/xiaohuilam/laravel/issues/9)
   * [singleton 和 bind](https://github.com/xiaohuilam/laravel/issues/10)
 * 事件机制
 * [Facade 机制](https://github.com/xiaohuilam/laravel/issues/12)
