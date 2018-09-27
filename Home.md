@@ -4,7 +4,7 @@ Laravel 深入浅出指南
 ## 写在前面
 
 #### Q. 本书所讲述用到的 Laravel 框架是哪个版本的？
-> [Laravel 5.7.0](https://github.com/laravel/laravel/releases/tag/v5.7.0)
+> [v5.7.0](https://github.com/laravel/laravel/releases/tag/v5.7.0)
 
 #### Q. 为什么要用 Github Issue 来写解析文章?
 > 这问题要分两步来回答：1 是为什么用 Github，2 是为什么用 Github Issue。
