@@ -1,6 +1,6 @@
 Laravel 深入浅出指南
 ---
-Laravel 5.7 源代码解析，新手进阶指南。
+Laravel 5.7 源代码解析，新手进阶指南。 [在线版](https://git.io/Laravel)
 
 ## 写在前面
 
