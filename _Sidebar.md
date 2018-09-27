@@ -9,8 +9,8 @@
   * AuthServiceProvider
   * SessionServiceProvider
 * Container
-  * make、singleton和bind
   * 依赖注入
+  * [singleton和bind](https://github.com/xiaohuilam/laravel/issues/10)
 * 事件机制
 * Macroable 解析
 * Facade 机制
