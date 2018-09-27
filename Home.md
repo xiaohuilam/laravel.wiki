@@ -34,8 +34,8 @@ Laravel 深入浅出指南
   * AuthServiceProvider
   * SessionServiceProvider
 * Container
-  * [singleton和bind](https://github.com/xiaohuilam/laravel/issues/10)
   * 依赖注入
+  * [singleton和bind](https://github.com/xiaohuilam/laravel/issues/10)
 * 事件机制
 * Macroable 解析
 * Facade 机制
