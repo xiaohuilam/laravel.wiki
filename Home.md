@@ -25,8 +25,8 @@ Laravel 5.7 源代码解析，新手进阶指南。 [在线版](https://git.io/L
 > 本项目使用「署名 4.0 国际」创作共享协议，声明来源和作者信息的原则下即可转载。来源是一定要带的，毕竟文档可能有错误校对，如果拷了内容而不负责标注来源，传播了错误的知识那就是误人子弟了。 
 
 ## 目录
-* [HTTP入口解析](https://github.com/xiaohuilam/laravel/issues/1)
-* [HTTP Kernel Handle解析](https://github.com/xiaohuilam/laravel/issues/2)
+* [HTTP 入口解析](https://github.com/xiaohuilam/laravel/issues/1)
+* [HTTP Kernel Handle 解析](https://github.com/xiaohuilam/laravel/issues/2)
 * [ServiceProvider Register](https://github.com/xiaohuilam/laravel/issues/3)
 * [ServiceProvider Boot](https://github.com/xiaohuilam/laravel/issues/4)
 * [Pipeline 管道](https://github.com/xiaohuilam/laravel/issues/5)
