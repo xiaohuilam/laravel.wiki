@@ -4,6 +4,7 @@
 * [ServiceProvider Register](https://github.com/xiaohuilam/laravel/issues/3)
 * [ServiceProvider Boot](https://github.com/xiaohuilam/laravel/issues/4)
 * [Pipeline 管道](https://github.com/xiaohuilam/laravel/issues/5)
+* [Response 对象](https://github.com/xiaohuilam/laravel/issues/14)
 * 服务提供者详解
   * [RouteServiceProvider](https://github.com/xiaohuilam/laravel/issues/6)
   * AuthServiceProvider
