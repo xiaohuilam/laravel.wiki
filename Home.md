@@ -4,7 +4,7 @@ Laravel 5.7 源代码解析，新手进阶指南。 [在线版](https://git.io/L
 
 ## 写在前面
 
-#### Q. 本书所讲述用到的 Laravel 框架是哪个版本的？
+#### Q. 本书所适用的 Laravel 版本
 > [v5.7.0](https://github.com/laravel/laravel/releases/tag/v5.7.0)
 
 #### Q. 为什么要用 Github Issue 来写解析文章?
