@@ -38,6 +38,8 @@ Laravel 5.7 源代码解析，新手进阶指南。 [在线版](https://git.io/L
 * Container
   * [依赖注入](https://github.com/xiaohuilam/laravel/issues/9)
   * [singleton 和 bind](https://github.com/xiaohuilam/laravel/issues/10)
-* 事件机制
+* [事件机制](https://github.com/xiaohuilam/laravel/issues/11)
+* 队列机制
+* 通知/广播机制
 * [Facade 机制](https://github.com/xiaohuilam/laravel/issues/12)
 * [Macroable 解析](https://github.com/xiaohuilam/laravel/issues/13)
