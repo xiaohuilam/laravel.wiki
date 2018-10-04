@@ -7,7 +7,7 @@
 * [Response 对象](https://github.com/xiaohuilam/laravel/issues/14)
 * 服务提供者详解
   * [RouteServiceProvider](https://github.com/xiaohuilam/laravel/issues/6)
-  * AuthServiceProvider
+  * ~~~AuthServiceProvider(这部分放弃不写了)~~~
   * [SessionServiceProvider](https://github.com/xiaohuilam/laravel/issues/8)
 * Container
   * [依赖注入](https://github.com/xiaohuilam/laravel/issues/9)
