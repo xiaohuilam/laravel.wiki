@@ -34,7 +34,7 @@ Laravel 5.7 源代码解析，新手进阶指南。 [在线版](https://git.io/L
 * 服务提供者详解
   * [RouteServiceProvider](https://github.com/xiaohuilam/laravel/issues/6)
   * AuthServiceProvider
-  * SessionServiceProvider
+  * [SessionServiceProvider](https://github.com/xiaohuilam/laravel/issues/8)
 * Container
   * [依赖注入](https://github.com/xiaohuilam/laravel/issues/9)
   * [singleton 和 bind](https://github.com/xiaohuilam/laravel/issues/10)
