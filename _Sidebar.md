@@ -18,3 +18,4 @@
 * [Facade 机制](https://github.com/xiaohuilam/laravel/issues/12)
 * [Macroable 解析](https://github.com/xiaohuilam/laravel/issues/13)
 * [神奇的 Manager 类](https://github.com/xiaohuilam/laravel/issues/16)
+* [UserProvider 和 Guard 机制](https://github.com/xiaohuilam/laravel/issues/17)
