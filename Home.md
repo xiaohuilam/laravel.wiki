@@ -46,4 +46,4 @@ Laravel 5.7 源代码解析，新手进阶指南。 [在线版](https://git.io/L
 * [UserProvider、Guard 和 Authenticatable 机制](https://github.com/xiaohuilam/laravel/issues/17)
 
 ## 流程草图
-![流程草图](https://cdn.jsdelivr.net/gh/xiaohuilam/laravel@v5.7.01/Laravel%20%E8%AF%B7%E6%B1%82%E6%B5%81%E7%A8%8B%E5%9B%BE.svg)
+![流程草图](https://xiaohuilam.github.io/laravel/laravel-flow-chart.svg)
