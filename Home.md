@@ -33,7 +33,6 @@ Laravel 5.7 源代码解析，新手进阶指南。 [在线版](https://git.io/L
 * [Response 对象](https://github.com/xiaohuilam/laravel/issues/14)
 * 服务提供者详解
   * [RouteServiceProvider](https://github.com/xiaohuilam/laravel/issues/6)
-  * ~~~AuthServiceProvider(这部分放弃不写了)~~~
   * [SessionServiceProvider](https://github.com/xiaohuilam/laravel/issues/8)
 * Container
   * [依赖注入](https://github.com/xiaohuilam/laravel/issues/9)
@@ -44,4 +43,4 @@ Laravel 5.7 源代码解析，新手进阶指南。 [在线版](https://git.io/L
 * [Facade 机制](https://github.com/xiaohuilam/laravel/issues/12)
 * [Macroable 解析](https://github.com/xiaohuilam/laravel/issues/13)
 * [神奇的 Manager 类](https://github.com/xiaohuilam/laravel/issues/16)
-* [UserProvider 和 Guard 机制](https://github.com/xiaohuilam/laravel/issues/17)
+* [UserProvider、Guard 和 Authenticatable 机制](https://github.com/xiaohuilam/laravel/issues/17)
