@@ -29,8 +29,8 @@ Laravel 5.7 源代码解析，新手进阶指南。 [在线版](https://git.io/L
 * [HTTP Kernel Handle 解析](https://github.com/xiaohuilam/laravel/issues/2)
 * [ServiceProvider Register](https://github.com/xiaohuilam/laravel/issues/3)
 * [ServiceProvider Boot](https://github.com/xiaohuilam/laravel/issues/4)
-* [Pipeline 管道](https://github.com/xiaohuilam/laravel/issues/5)
-* [Response 对象](https://github.com/xiaohuilam/laravel/issues/14)
+* [Pipeline 和 Middleware](https://github.com/xiaohuilam/laravel/issues/5)
+* [Response 对象和 Kernel::terminate](https://github.com/xiaohuilam/laravel/issues/14)
 * 服务提供者详解
   * [RouteServiceProvider](https://github.com/xiaohuilam/laravel/issues/6)
   * [SessionServiceProvider](https://github.com/xiaohuilam/laravel/issues/8)
@@ -46,4 +46,4 @@ Laravel 5.7 源代码解析，新手进阶指南。 [在线版](https://git.io/L
 * [UserProvider、Guard 和 Authenticatable 机制](https://github.com/xiaohuilam/laravel/issues/17)
 
 ## 流程草图
-![流程草图](https://xiaohuilam.github.io/laravel/laravel-flow-chart.svg)
+![流程草图](https://xiaohuilam.github.io/laravel/laravel-flow-chart.svg?v=20181005)
