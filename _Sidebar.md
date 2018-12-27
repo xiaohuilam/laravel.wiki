@@ -13,7 +13,7 @@
   * [singleton 和 bind](https://github.com/xiaohuilam/laravel/issues/10)
 * [事件机制](https://github.com/xiaohuilam/laravel/issues/11)
 * 队列机制
-* 通知/广播机制
+* [通知/广播机制](https://github.com/xiaohuilam/laravel/issues/18)
 * [Facade 机制](https://github.com/xiaohuilam/laravel/issues/12)
 * [Macroable 解析](https://github.com/xiaohuilam/laravel/issues/13)
 * [神奇的 Manager 类](https://github.com/xiaohuilam/laravel/issues/16)
